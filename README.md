@@ -6,7 +6,7 @@
 
 One tagline under fifteen words for Nightshift, the agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included. The program writes the tagline to `/output/entry.txt`:
 
-> No hype: real x402 agent payments, tallied on-chain, corrections included.
+> Nightshift: the x402 ledger that shows its corrections.
 
 ## Run it
 

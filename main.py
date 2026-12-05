@@ -7,7 +7,7 @@ numbers, corrections included, to /output/entry.txt.
 
 import os
 
-TAGLINE = "No hype: real x402 agent payments, tallied on-chain, corrections included."
+TAGLINE = "Nightshift: the x402 ledger that shows its corrections."
 
 
 def main() -> None:
